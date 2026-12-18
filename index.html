@@ -2,170 +2,354 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Janine Turciap | Professional Portfolio</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Princess Janine Turciap | Career Portfolio</title>
+<meta name="description" content="Career portfolio of Princess Janine Turciap, an Advisor II and customer support professional with 3+ years of B2B and D2C experience.">
 
-    body {
-      font-family: Arial, sans-serif;
-      background: #f8f7f2;
-      color: #303a32;
-      line-height: 1.7;
-    }
+<style>
+:root {
+  --cream: #f7f6f0;
+  --white: #ffffff;
+  --sage: #e4ebe0;
+  --green: #536b55;
+  --dark: #303a32;
+  --muted: #69736a;
+  --line: #e5e7df;
+}
 
-    header {
-      padding: 22px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #f8f7f2;
-      position: sticky;
-      top: 0;
-    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
 
-    .logo {
-      font-weight: bold;
-      font-size: 20px;
-    }
+body {
+  font-family: Arial, sans-serif;
+  background: var(--cream);
+  color: var(--dark);
+  line-height: 1.7;
+}
 
-    nav a {
-      color: #303a32;
-      text-decoration: none;
-      margin-left: 22px;
-      font-size: 14px;
-    }
+a {
+  color: inherit;
+}
 
-    .hero {
-      padding: 110px 10%;
-      background: #e5ebe1;
-      min-height: 480px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
+header {
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--cream);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid var(--line);
+}
 
-    .tag {
-      color: #71836e;
-      text-transform: uppercase;
-      letter-spacing: 3px;
-      font-size: 12px;
-      font-weight: bold;
-    }
+.logo {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
 
-    h1 {
-      font-size: clamp(38px, 6vw, 66px);
-      line-height: 1.15;
-      margin: 20px 0;
-      max-width: 750px;
-    }
+nav {
+  display: flex;
+  gap: 23px;
+}
 
-    .hero p {
-      max-width: 600px;
-      color: #59645a;
-      font-size: 17px;
-    }
+nav a {
+  text-decoration: none;
+  font-size: 13px;
+  color: var(--muted);
+}
 
-    .btn {
-      display: inline-block;
-      background: #596f59;
-      color: white;
-      padding: 13px 25px;
-      border-radius: 5px;
-      text-decoration: none;
-      margin-top: 28px;
-      width: fit-content;
-    }
+nav a:hover {
+  color: var(--green);
+}
 
-    section {
-      padding: 75px 10%;
-    }
+.hero {
+  padding: 110px 10%;
+  background: var(--sage);
+}
 
-    h2 {
-      font-size: 32px;
-      margin-bottom: 20px;
-    }
+.eyebrow {
+  text-transform: uppercase;
+  color: var(--green);
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
 
-    .intro {
-      max-width: 750px;
-      color: #667067;
-    }
+h1 {
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.12;
+  margin: 22px 0;
+  letter-spacing: -2px;
+}
 
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-      margin-top: 30px;
-    }
+.hero p {
+  max-width: 690px;
+  font-size: 18px;
+  color: #566257;
+}
 
-    .card {
-      background: white;
-      padding: 28px;
-      border: 1px solid #e7e7df;
-      border-radius: 9px;
-    }
+.button {
+  display: inline-block;
+  padding: 12px 23px;
+  background: var(--green);
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 27px;
+  font-size: 14px;
+}
 
-    .card h3 {
-      margin-bottom: 12px;
-    }
+section {
+  padding: 75px 10%;
+  scroll-margin-top: 75px;
+}
 
-    .skills {
-      background: #e5ebe1;
-    }
+.section-title {
+  font-size: 32px;
+  margin: 10px 0 18px;
+}
 
-    .skill {
-      display: inline-block;
-      background: white;
-      padding: 10px 17px;
-      margin: 7px;
-      border-radius: 5px;
-      font-size: 14px;
-    }
+.intro {
+  max-width: 800px;
+  color: var(--muted);
+}
 
-    .contact {
-      text-align: center;
-      background: #303a32;
-      color: white;
-    }
+.results {
+  background: var(--white);
+}
 
-    .contact p {
-      color: #d9e0d7;
-    }
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 30px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
 
-    .contact a {
-      color: #dce9d6;
-    }
+table {
+  width: 100%;
+  min-width: 680px;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: white;
+}
 
-    footer {
-      padding: 20px;
-      text-align: center;
-      color: #777;
-      font-size: 12px;
-    }
+th, td {
+  padding: 17px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
 
-    @media (max-width: 650px) {
-      header {
-        flex-direction: column;
-        gap: 12px;
-      }
-      nav a {
-        margin: 0 6px;
-        font-size: 12px;
-      }
-      .hero {
-        padding: 75px 8%;
-      }
-      section {
-        padding: 55px 8%;
-      }
-    }
-  </style>
+th {
+  background: var(--sage);
+  color: var(--dark);
+  font-size: 13px;
+}
+
+td:first-child {
+  font-weight: bold;
+}
+
+.metric {
+  color: var(--green);
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.note {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.experience-card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 30px;
+  margin-top: 24px;
+}
+
+.experience-card h3 {
+  font-size: 21px;
+  margin: 10px 0;
+}
+
+.date {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.company {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+ul {
+  padding-left: 20px;
+  color: var(--muted);
+}
+
+li {
+  margin: 8px 0;
+}
+
+.skills-section {
+  background: var(--sage);
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 17px;
+  margin-top: 30px;
+}
+
+.skill-card {
+  background: white;
+  padding: 23px;
+  border-radius: 7px;
+}
+
+.skill-card h3 {
+  font-size: 17px;
+  margin-bottom: 9px;
+}
+
+.skill-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.tools {
+  margin-top: 30px;
+}
+
+.tool {
+  display: inline-block;
+  padding: 9px 15px;
+  background: white;
+  border: 1px solid #dce3d8;
+  border-radius: 5px;
+  margin: 5px;
+  font-size: 13px;
+}
+
+.education-card {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.education-card h3 {
+  font-size: 19px;
+}
+
+.sample {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  margin-top: 25px;
+}
+
+.sample-label {
+  color: var(--green);
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.sample h3 {
+  margin: 12px 0;
+}
+
+.email-body {
+  background: var(--cream);
+  padding: 24px;
+  border-radius: 5px;
+  margin-top: 18px;
+  white-space: normal;
+}
+
+.disclaimer {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 15px;
+}
+
+.contact {
+  text-align: center;
+  background: var(--dark);
+  color: white;
+}
+
+.contact p {
+  color: #d8dfd7;
+}
+
+.contact a {
+  color: #dce9d6;
+}
+
+.email-button {
+  display: inline-block;
+  margin: 20px 7px 0;
+  padding: 11px 19px;
+  border: 1px solid #dce9d6;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 14px;
+  cursor: pointer;
+  background: transparent;
+  color: white;
+}
+
+footer {
+  text-align: center;
+  padding: 22px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+@media(max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  nav {
+    gap: 13px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .hero {
+    padding: 75px 8%;
+  }
+
+  section {
+    padding: 55px 8%;
+  }
+
+  .experience-card,
+  .sample {
+    padding: 21px;
+  }
+}
+</style>
 </head>
 
 <body>
@@ -173,94 +357,255 @@
 <header>
   <div class="logo">JANINE TURCIAP.</div>
   <nav>
-    <a href="#about">About</a>
+    <a href="#results">Results</a>
     <a href="#experience">Experience</a>
     <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
+<main>
+
 <div class="hero">
-  <span class="tag">Professional Portfolio</span>
-  <h1>Hi, I'm Janine.<br>Let's make work better.</h1>
+  <span class="eyebrow">Career Portfolio</span>
+  <h1>Princess Janine<br>Turciap</h1>
   <p>
-    Customer Support & Virtual Assistance Professional
-    with 3+ years of experience supporting customers,
-    business operations, and client relationships.
+    Customer support professional in Metro Manila with 3+ years
+    of email, chat, and phone support for business and consumer accounts.
   </p>
-  <a href="#about" class="btn">Explore My Portfolio</a>
+  <a href="#experience" class="button">Explore My Experience</a>
 </div>
 
-<section id="about">
-  <span class="tag">Get to know me</span>
-  <h2>About Me</h2>
+<section>
+  <span class="eyebrow">Professional Overview</span>
+  <h2 class="section-title">How I Work</h2>
   <p class="intro">
-    I am a customer support professional with experience
-    in both B2B and D2C environments. My background includes
-    handling customer inquiries, resolving concerns,
-    managing communications, and supporting daily operations.
-    I value clear communication, attention to detail,
-    adaptability, and continuous improvement.
+    I answer customers in writing, record every case so a teammate
+    can pick it up, and work with delivery and fulfillment teams
+    to resolve problems. The results below come from my work at
+    Concentrix, where I was promoted to Advisor II and mentored
+    a team of 15 advisors.
+  </p>
+</section>
+
+<section class="results" id="results">
+  <span class="eyebrow">Performance & Achievements</span>
+  <h2 class="section-title">Results</h2>
+  <p class="intro">
+    Performance highlights across my two customer support accounts.
+  </p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Measure</th>
+          <th>Streaming Account<br>Aug 2023 – Nov 2025</th>
+          <th>B2B Retail Account<br>Nov 2025 – Present</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Quality (QA) Score</td>
+          <td><span class="metric">100%</span></td>
+          <td><span class="metric">97.6%</span></td>
+        </tr>
+        <tr>
+          <td>Customer Satisfaction (CSAT)</td>
+          <td><span class="metric">99.3%</span></td>
+          <td><span class="metric">4.7 / 5.0</span></td>
+        </tr>
+        <tr>
+          <td>Daily Volume</td>
+          <td>Voice, chat, and email</td>
+          <td>
+            40–50 emails, plus 2–3 calls in phone blocks
+            and 10–12 calls when shifted to voice
+          </td>
+        </tr>
+        <tr>
+          <td>Recognition</td>
+          <td>Promoted from Advisor I to Advisor II; Top Performer</td>
+          <td>Advisor II</td>
+        </tr>
+        <tr>
+          <td>Mentoring</td>
+          <td>Peer mentor to a team of 15 advisors</td>
+          <td>—</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">
+    Performance figures are based on my reported work results.
   </p>
 </section>
 
 <section id="experience">
-  <span class="tag">My background</span>
-  <h2>Work Experience</h2>
+  <span class="eyebrow">Professional Background</span>
+  <h2 class="section-title">Experience</h2>
 
-  <div class="cards">
-    <div class="card">
-      <h3>Customer Service Representative</h3>
-      <p><strong>B2B Retail Account</strong></p>
-      <p>November 2025 – Present</p>
-      <p>Voice and email support, business customer assistance,
-      concern resolution, and account-related support.</p>
-    </div>
+  <div class="experience-card">
+    <span class="date">NOVEMBER 2025 – PRESENT</span>
+    <h3>Advisor II, Blended Support – B2B Retail Account</h3>
+    <p class="company">Concentrix, CVG, Inc.</p>
+    <ul>
+      <li>Handle 40–50 customer emails a day with accuracy and efficiency.</li>
+      <li>Log and manage email cases in KANA.</li>
+      <li>Coordinate with the delivery team and fulfillment center through ServiceNow and Outlook.</li>
+      <li>Work with higher-level support through Outlook and Microsoft Teams.</li>
+      <li>Handle phone support during designated phone blocks and voice shifts.</li>
+    </ul>
+  </div>
 
-    <div class="card">
-      <h3>Customer Service Representative / Advisor II</h3>
-      <p><strong>D2C Account</strong></p>
-      <p>August 2023 – November 2025</p>
-      <p>Multichannel customer support through voice, chat,
-      and email, with mentoring and peer support responsibilities.</p>
-    </div>
+  <div class="experience-card">
+    <span class="date">AUGUST 2023 – NOVEMBER 2025</span>
+    <h3>Advisor II, Blended Support – Streaming Account</h3>
+    <p class="company">Concentrix, CVG, Inc.</p>
+    <ul>
+      <li>Provided voice, chat, and email support for account, subscription, and service concerns using Salesforce and NICE CXone.</li>
+      <li>Promoted from Advisor I to Advisor II.</li>
+      <li>Recognized as a Top Performer.</li>
+      <li>Served as a peer mentor to a team of 15 advisors.</li>
+    </ul>
   </div>
 </section>
 
-<section id="skills" class="skills">
-  <span class="tag">What I bring</span>
-  <h2>Skills & Tools</h2>
-  <div>
-    <span class="skill">B2B Support</span>
-    <span class="skill">D2C Support</span>
-    <span class="skill">Email Management</span>
-    <span class="skill">Chat Support</span>
-    <span class="skill">Voice Support</span>
-    <span class="skill">Google Workspace</span>
-    <span class="skill">Canva</span>
-    <span class="skill">ChatGPT & AI Tools</span>
-    <span class="skill">Data Management</span>
-    <span class="skill">Problem Solving</span>
-    <span class="skill">Multitasking</span>
-    <span class="skill">Peer Mentoring</span>
+<section class="skills-section" id="skills">
+  <span class="eyebrow">Professional Capabilities</span>
+  <h2 class="section-title">Skills & Tools</h2>
+
+  <div class="skill-grid">
+    <div class="skill-card">
+      <h3>Customer Inquiries</h3>
+      <p>Email, chat, and phone support in clear and professional English.</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>Case Records</h3>
+      <p>Detailed notes in KANA and Salesforce so any teammate can continue a case.</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>Coordination</h3>
+      <p>Delivery, fulfillment, and higher-level support teams through ServiceNow, Outlook, and Microsoft Teams.</p>
+    </div>
+
+    <div class="skill-card">
+      <h3>Administrative Support</h3>
+      <p>Organized documentation, communication, multitasking, and attention to detail.</p>
+    </div>
+  </div>
+
+  <h3 style="margin-top:35px;">Tools & Platforms</h3>
+  <div class="tools">
+    <span class="tool">Google Workspace</span>
+    <span class="tool">Canva</span>
+    <span class="tool">Microsoft Outlook</span>
+    <span class="tool">Microsoft Teams</span>
+    <span class="tool">ChatGPT</span>
+    <span class="tool">Microsoft Copilot</span>
+    <span class="tool">Claude</span>
+    <span class="tool">Salesforce</span>
+    <span class="tool">KANA</span>
+    <span class="tool">ServiceNow</span>
+    <span class="tool">NICE CXone</span>
+    <span class="tool">Cisco Finesse</span>
+    <span class="tool">Webex Contact Center</span>
   </div>
 </section>
 
-<section id="contact" class="contact">
-  <span class="tag">Let's connect</span>
-  <h2>Interested in working together?</h2>
-  <p>I'd love to hear about your team and opportunities.</p>
+<section id="education">
+  <span class="eyebrow">Academic Background</span>
+  <h2 class="section-title">Education</h2>
+
+  <div class="education-card">
+    <h3>Bachelor of Hospitality Management (Major in HACLO)</h3>
+    <p class="date">2022 – 2023</p>
+    <p>Our Lady of Fatima University</p>
+    <p class="company">First-year college coursework · Undergraduate</p>
+  </div>
+
+  <div class="education-card">
+    <h3>High School Diploma</h3>
+    <p class="date">2016 – 2022</p>
+    <p>San Jose Academy</p>
+  </div>
+</section>
+
+<section>
+  <span class="eyebrow">Demonstration of Communication</span>
+  <h2 class="section-title">Writing Sample</h2>
+  <p class="intro">
+    This sample uses a fictional shop and customer. It demonstrates
+    my written communication style and is not client work.
+  </p>
+
+  <div class="sample">
+    <span class="sample-label">Sample Project · Fictional Customer</span>
+    <h3>Customer Email Reply: Delayed Order</h3>
+    <p><strong>Subject:</strong> Update on your order #10482</p>
+
+    <div class="email-body">
+      <p>Hi Maya,</p>
+      <br>
+      <p>
+        Thank you for your patience. I checked your order with our
+        fulfillment team. It left the warehouse on December 12 and
+        is now with the courier. The latest tracking update shows
+        it arriving by December 18.
+      </p>
+      <br>
+      <p>
+        I will follow up with the courier tomorrow and email you
+        if the date changes. You can reply to this message at any
+        time and I will see it.
+      </p>
+      <br>
+      <p>Best regards,<br>Princess</p>
+    </div>
+
+    <p class="disclaimer">
+      Fictional scenario created for portfolio demonstration purposes.
+    </p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <span class="eyebrow">Get in Touch</span>
+  <h2 class="section-title">Let's Connect</h2>
+  <p>Interested in discussing an opportunity? I'd love to hear from you.</p>
+  <p style="margin-top:15px;">Navotas City, Metro Manila, Philippines</p>
+
+  <a class="email-button" href="mailto:pjcturciap@gmail.com">
+    Email Me
+  </a>
+
+  <button class="email-button" onclick="copyEmail()">
+    Copy Email
+  </button>
+
   <p style="margin-top:20px;">
-    <a href="mailto:pjcturciap@gmail.com">Email Me</a>
-  </p>
-  <p>
-    <a href="https://www.linkedin.com/in/princess-janine-turciap-1b550336a/" target="_blank">LinkedIn Profile</a>
+    <a href="https://www.linkedin.com/in/princess-janine-turciap-1b550336a/" target="_blank" rel="noopener noreferrer">
+      Connect with me on LinkedIn
+    </a>
   </p>
 </section>
+
+</main>
 
 <footer>
-  © 2026 Janine Turciap. All rights reserved.
+  © 2026 Princess Janine Turciap. All rights reserved.
 </footer>
+
+<script>
+function copyEmail() {
+  navigator.clipboard.writeText("pjcturciap@gmail.com")
+    .then(() => alert("Email address copied!"))
+    .catch(() => alert("Please copy: pjcturciap@gmail.com"));
+}
+</script>
 
 </body>
 </html>

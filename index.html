@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Janine Turciap | Professional Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f7f2;
+      color: #303a32;
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f8f7f2;
+      position: sticky;
+      top: 0;
+    }
+
+    .logo {
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    nav a {
+      color: #303a32;
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+
+    .hero {
+      padding: 110px 10%;
+      background: #e5ebe1;
+      min-height: 480px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .tag {
+      color: #71836e;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(38px, 6vw, 66px);
+      line-height: 1.15;
+      margin: 20px 0;
+      max-width: 750px;
+    }
+
+    .hero p {
+      max-width: 600px;
+      color: #59645a;
+      font-size: 17px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #596f59;
+      color: white;
+      padding: 13px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-top: 28px;
+      width: fit-content;
+    }
+
+    section {
+      padding: 75px 10%;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    .intro {
+      max-width: 750px;
+      color: #667067;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 28px;
+      border: 1px solid #e7e7df;
+      border-radius: 9px;
+    }
+
+    .card h3 {
+      margin-bottom: 12px;
+    }
+
+    .skills {
+      background: #e5ebe1;
+    }
+
+    .skill {
+      display: inline-block;
+      background: white;
+      padding: 10px 17px;
+      margin: 7px;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .contact {
+      text-align: center;
+      background: #303a32;
+      color: white;
+    }
+
+    .contact p {
+      color: #d9e0d7;
+    }
+
+    .contact a {
+      color: #dce9d6;
+    }
+
+    footer {
+      padding: 20px;
+      text-align: center;
+      color: #777;
+      font-size: 12px;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+      nav a {
+        margin: 0 6px;
+        font-size: 12px;
+      }
+      .hero {
+        padding: 75px 8%;
+      }
+      section {
+        padding: 55px 8%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">JANINE TURCIAP.</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <span class="tag">Professional Portfolio</span>
+  <h1>Hi, I'm Janine.<br>Let's make work better.</h1>
+  <p>
+    Customer Support & Virtual Assistance Professional
+    with 3+ years of experience supporting customers,
+    business operations, and client relationships.
+  </p>
+  <a href="#about" class="btn">Explore My Portfolio</a>
+</div>
+
+<section id="about">
+  <span class="tag">Get to know me</span>
+  <h2>About Me</h2>
+  <p class="intro">
+    I am a customer support professional with experience
+    in both B2B and D2C environments. My background includes
+    handling customer inquiries, resolving concerns,
+    managing communications, and supporting daily operations.
+    I value clear communication, attention to detail,
+    adaptability, and continuous improvement.
+  </p>
+</section>
+
+<section id="experience">
+  <span class="tag">My background</span>
+  <h2>Work Experience</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Customer Service Representative</h3>
+      <p><strong>B2B Retail Account</strong></p>
+      <p>November 2025 – Present</p>
+      <p>Voice and email support, business customer assistance,
+      concern resolution, and account-related support.</p>
+    </div>
+
+    <div class="card">
+      <h3>Customer Service Representative / Advisor II</h3>
+      <p><strong>D2C Account</strong></p>
+      <p>August 2023 – November 2025</p>
+      <p>Multichannel customer support through voice, chat,
+      and email, with mentoring and peer support responsibilities.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="skills">
+  <span class="tag">What I bring</span>
+  <h2>Skills & Tools</h2>
+  <div>
+    <span class="skill">B2B Support</span>
+    <span class="skill">D2C Support</span>
+    <span class="skill">Email Management</span>
+    <span class="skill">Chat Support</span>
+    <span class="skill">Voice Support</span>
+    <span class="skill">Google Workspace</span>
+    <span class="skill">Canva</span>
+    <span class="skill">ChatGPT & AI Tools</span>
+    <span class="skill">Data Management</span>
+    <span class="skill">Problem Solving</span>
+    <span class="skill">Multitasking</span>
+    <span class="skill">Peer Mentoring</span>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <span class="tag">Let's connect</span>
+  <h2>Interested in working together?</h2>
+  <p>I'd love to hear about your team and opportunities.</p>
+  <p style="margin-top:20px;">
+    <a href="mailto:pjcturciap@gmail.com">Email Me</a>
+  </p>
+  <p>
+    <a href="https://www.linkedin.com/in/princess-janine-turciap-1b550336a/" target="_blank">LinkedIn Profile</a>
+  </p>
+</section>
+
+<footer>
+  © 2026 Janine Turciap. All rights reserved.
+</footer>
+
+</body>
+</html>
